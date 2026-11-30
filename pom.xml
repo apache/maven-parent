@@ -1286,8 +1286,10 @@ under the License.</licenseText>
           <artifactId>apache-rat-plugin</artifactId>
           <configuration>
             <inputExcludes combine.children="append">
-              <!-- Git metadata file in linked worktrees -->
+              <!-- Git configuration files and the linked worktree pointer -->
               <exclude>.git</exclude>
+              <exclude>**/.gitignore</exclude>
+              <exclude>**/.gitattributes</exclude>
               <exclude>.java-version</exclude>
               <!-- Jenkins job with local Maven repository -->
               <exclude>.repository/**</exclude>
