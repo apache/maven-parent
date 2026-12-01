@@ -987,7 +987,7 @@ under the License.
     <!-- DO NOT UPGRADE to 4: incompatible with Maven 3 -->
     <version.plexus-xml>3.1.1</version.plexus-xml>
     <!-- 5.x while Maven 3 plugins build on JDK 8; JUnit 6 needs Java 17, and a Java 17 project can set 6.x here -->
-    <versions.junit>5.14.4</versions.junit>
+    <versions.junit>5.14.5</versions.junit>
     <version.maven-shared-resources>6</version.maven-shared-resources>
     <project.build.outputTimestamp>2026-09-17T20:32:40Z</project.build.outputTimestamp>
   </properties>
