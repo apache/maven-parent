@@ -1199,6 +1199,10 @@ under the License.</licenseText>
             <environmentVariables>
               <JENKINS_MAVEN_AGENT_DISABLED>true</JENKINS_MAVEN_AGENT_DISABLED>
             </environmentVariables>
+            <properties>
+              <!-- reuse the prefixes file the main build cached instead of fetching it from Central in every IT -->
+              <aether.remoteRepositoryFilter.prefixes.basedir>${settings.localRepository}/.meta</aether.remoteRepositoryFilter.prefixes.basedir>
+            </properties>
           </configuration>
         </plugin>
         <plugin>
