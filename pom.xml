@@ -980,6 +980,8 @@ under the License.
     <maven.site.path.suffix>LATEST</maven.site.path.suffix>
     <invoker.rerunFailingTestsCount>1</invoker.rerunFailingTestsCount>
     <invoker.streamLogsOnFailures>true</invoker.streamLogsOnFailures>
+    <!-- Groovy for invoker scripts on JDK 17+ (java17+ profile); below 17 the invoker's own Groovy 4 is used -->
+    <invokerGroovyVersion>6.0.1</invokerGroovyVersion>
     <version.sisu-maven-plugin>1.1.2</version.sisu-maven-plugin>
     <version.plexus-utils>4.3.0</version.plexus-utils>
     <version.spotless-maven-plugin>3.12.0</version.spotless-maven-plugin>
@@ -1391,6 +1393,32 @@ under the License.</licenseText>
         <jdk>[17,)</jdk>
       </activation>
       <build>
+        <pluginManagement>
+          <plugins>
+            <!-- Groovy 4.0.x cannot read JDK 28 class files (GROOVY-12438); Groovy 6 needs Java 17 -->
+            <plugin>
+              <groupId>org.apache.maven.plugins</groupId>
+              <artifactId>maven-invoker-plugin</artifactId>
+              <dependencies>
+                <dependency>
+                  <groupId>org.apache.groovy</groupId>
+                  <artifactId>groovy</artifactId>
+                  <version>${invokerGroovyVersion}</version>
+                </dependency>
+                <dependency>
+                  <groupId>org.apache.groovy</groupId>
+                  <artifactId>groovy-json</artifactId>
+                  <version>${invokerGroovyVersion}</version>
+                </dependency>
+                <dependency>
+                  <groupId>org.apache.groovy</groupId>
+                  <artifactId>groovy-xml</artifactId>
+                  <version>${invokerGroovyVersion}</version>
+                </dependency>
+              </dependencies>
+            </plugin>
+          </plugins>
+        </pluginManagement>
         <!--- newer versions of plugins requires JDK 17 -->
         <plugins>
           <plugin>
