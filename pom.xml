@@ -985,7 +985,7 @@ under the License.
     <version.sisu-maven-plugin>1.1.2</version.sisu-maven-plugin>
     <version.plexus-utils>4.3.0</version.plexus-utils>
     <version.spotless-maven-plugin>3.12.0</version.spotless-maven-plugin>
-    <version.palantirJavaFormat>2.103.0</version.palantirJavaFormat>
+    <version.openJavaFormat>17.1.0</version.openJavaFormat>
     <!-- DO NOT UPGRADE to 4: incompatible with Maven 3 -->
     <version.plexus-xml>3.1.2</version.plexus-xml>
     <!-- 5.x while Maven 3 plugins build on JDK 8; JUnit 6 needs Java 17, and a Java 17 project can set 6.x here -->
@@ -1232,11 +1232,12 @@ under the License.</licenseText>
           <version>${version.spotless-maven-plugin}</version>
           <configuration>
             <java>
-              <!-- orders of used formatters are important MPOM-376 -->
-              <!-- eg. palantir override importOrder, so should be first -->
+              <!-- Run the formatter before importOrder so Maven's import order wins (MPOM-376). -->
               <palantirJavaFormat>
-                <!-- Declare version so that spotless does not choose a version based on JDK version -->
-                <version>${version.palantirJavaFormat}</version>
+                <!-- Use open-java-format on all supported JDKs because palantir-java-format fails on JDK 27
+                     (palantir/palantir-java-format#1786). -->
+                <groupArtifact>dev.openjavaformat:open-java-format</groupArtifact>
+                <version>${version.openJavaFormat}</version>
               </palantirJavaFormat>
               <removeUnusedImports />
               <importOrder>
@@ -1659,14 +1660,14 @@ under the License.</licenseText>
       </pluginRepositories>
     </profile>
     <profile>
-      <!-- a profile to allow dependabot to manage palantir-java-format version -->
-      <id>palantir-javaformat-dependabot</id>
+      <!-- Allow Dependabot to manage the open-java-format version. -->
+      <id>open-java-format-dependabot</id>
       <dependencyManagement>
         <dependencies>
           <dependency>
-            <groupId>com.palantir.javaformat</groupId>
-            <artifactId>palantir-java-format</artifactId>
-            <version>${version.palantirJavaFormat}</version>
+            <groupId>dev.openjavaformat</groupId>
+            <artifactId>open-java-format</artifactId>
+            <version>${version.openJavaFormat}</version>
           </dependency>
         </dependencies>
       </dependencyManagement>
