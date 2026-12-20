@@ -982,6 +982,8 @@ under the License.
     <invoker.streamLogsOnFailures>true</invoker.streamLogsOnFailures>
     <!-- Groovy for invoker scripts on JDK 17+ (java17+ profile); below 17 the invoker's own Groovy 4 is used -->
     <invokerGroovyVersion>6.0.1</invokerGroovyVersion>
+    <!-- always defined, so a child can append @{argLine} to its own surefire argLine; set by jdk28-objenesis -->
+    <argLine />
     <version.sisu-maven-plugin>1.1.2</version.sisu-maven-plugin>
     <version.plexus-utils>4.3.0</version.plexus-utils>
     <version.spotless-maven-plugin>3.12.0</version.spotless-maven-plugin>
@@ -1431,6 +1433,17 @@ under the License.</licenseText>
           </plugin>
         </plugins>
       </build>
+    </profile>
+    <profile>
+      <!-- JDK 28 disables ReflectionFactory.newConstructorForSerialization (JDK-8393262), which Objenesis
+           behind Mockito needs; drop once a released Objenesis has easymock/objenesis#555 -->
+      <id>jdk28-objenesis</id>
+      <activation>
+        <jdk>[28,)</jdk>
+      </activation>
+      <properties>
+        <argLine>-Djdk.reflect.allowNonSerializableConstruction=true</argLine>
+      </properties>
     </profile>
     <profile>
       <id>apache-release</id>
