@@ -110,6 +110,16 @@ mvn scm-publish:publish-scm
 
 See [deploying Maven components reference documentation](/developers/website/deploy-component-reference-documentation.html) for more information.
 
+Apache Trusted Releases (ATR)
+-----------------------------
+
+The [`push-to-atr` profile](/pom/asf/#the-push-to-atr-profile) inherited from the ASF parent POM uploads the source release to
+[ATR](https://releases.apache.org/) during `mvn release:perform -Ppush-to-atr`.
+
+This POM sets the `atr.createVersion` property to `true`, so the `check-composing` goal of
+[`atr-maven-plugin`](https://apache.github.io/tooling-atr-maven-plugin/) creates the release version in ATR
+when it does not exist yet: there is no need to start the release in ATR by hand before `release:perform`.
+
 History
 -------
 
