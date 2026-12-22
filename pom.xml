@@ -991,6 +991,8 @@ under the License.
     <!-- 5.x while Maven 3 plugins build on JDK 8; JUnit 6 needs Java 17, and a Java 17 project can set 6.x here -->
     <versions.junit>5.14.5</versions.junit>
     <version.maven-shared-resources>7</version.maven-shared-resources>
+    <!-- create the version (draft) in ATR automatically when it does not exist yet, used by push-to-atr profile -->
+    <atr.createVersion>true</atr.createVersion>
     <project.build.outputTimestamp>2026-09-17T20:32:40Z</project.build.outputTimestamp>
   </properties>
 
