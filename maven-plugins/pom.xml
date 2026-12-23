@@ -61,9 +61,6 @@ under the License.
             <execution>
               <id>default-descriptor</id>
               <phase>process-classes</phase>
-              <configuration>
-                <internalJavadocBaseUrl>./apidocs/</internalJavadocBaseUrl>
-              </configuration>
             </execution>
             <execution>
               <id>generate-helpmojo</id>
