@@ -69,15 +69,6 @@ under the License.
       <timezone>+1</timezone>
     </developer>
     <developer>
-      <id>baerrach</id>
-      <name>Barrie Treloar</name>
-      <email>baerrach@apache.org</email>
-      <roles>
-        <role>PMC Member</role>
-      </roles>
-      <timezone>Australia/Adelaide</timezone>
-    </developer>
-    <developer>
       <id>bimargulies</id>
       <name>Benson Margulies</name>
       <email>bimargulies@apache.org</email>
@@ -194,15 +185,6 @@ under the License.
       <properties>
         <twitter>@khmarbaise</twitter>
       </properties>
-    </developer>
-    <developer>
-      <id>krosenvold</id>
-      <name>Kristian Rosenvold</name>
-      <email>krosenvold@apache.org</email>
-      <roles>
-        <role>PMC Member</role>
-      </roles>
-      <timezone>+1</timezone>
     </developer>
     <developer>
       <id>kwin</id>
@@ -363,6 +345,15 @@ under the License.
         <role>Committer</role>
       </roles>
       <timezone>Europe/Berlin</timezone>
+    </developer>
+    <developer>
+      <id>baerrach</id>
+      <name>Barrie Treloar</name>
+      <email>baerrach@apache.org</email>
+      <roles>
+        <role>Committer</role>
+      </roles>
+      <timezone>Australia/Adelaide</timezone>
     </developer>
     <developer>
       <id>bdemers</id>
@@ -805,6 +796,15 @@ under the License.
       <name>Kenney Westerhof</name>
       <email>kenney@apache.org</email>
       <organization>Neonics</organization>
+      <roles>
+        <role>Emeritus</role>
+      </roles>
+      <timezone>+1</timezone>
+    </developer>
+    <developer>
+      <id>krosenvold</id>
+      <name>Kristian Rosenvold</name>
+      <email>krosenvold@apache.org</email>
       <roles>
         <role>Emeritus</role>
       </roles>
