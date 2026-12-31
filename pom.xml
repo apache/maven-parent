@@ -1105,6 +1105,10 @@ under the License.</licenseText>
             <checkoutDirectory>${maven.site.cache}/${maven.site.path}</checkoutDirectory>
             <serverId>apache.releases.https</serverId>
             <tryUpdate>true</tryUpdate>
+            <!-- sites no longer build Javadoc: keep the pages published earlier, they are linked from elsewhere -->
+            <ignorePathsToDelete>
+              <ignorePathToDelete>apidocs</ignorePathToDelete>
+            </ignorePathsToDelete>
           </configuration>
         </plugin>
         <plugin>
