@@ -374,6 +374,16 @@ under the License.
       <timezone>+1</timezone>
     </developer>
     <developer>
+      <id>brett</id>
+      <name>Brett Porter</name>
+      <email>brett@apache.org</email>
+      <organization>ASF</organization>
+      <roles>
+        <role>Committer</role>
+      </roles>
+      <timezone>+10</timezone>
+    </developer>
+    <developer>
       <id>chrisgwarp</id>
       <name>Chris Graham</name>
       <email>chrisgwarp@apache.org</email>
@@ -409,16 +419,6 @@ under the License.
         <role>Committer</role>
       </roles>
       <timezone>-8</timezone>
-    </developer>
-    <developer>
-      <id>brett</id>
-      <name>Brett Porter</name>
-      <email>brett@apache.org</email>
-      <organization>ASF</organization>
-      <roles>
-        <role>Committer</role>
-      </roles>
-      <timezone>+10</timezone>
     </developer>
     <developer>
       <id>eolivelli</id>
