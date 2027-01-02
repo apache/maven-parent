@@ -347,15 +347,6 @@ under the License.
       <timezone>Europe/Berlin</timezone>
     </developer>
     <developer>
-      <id>baerrach</id>
-      <name>Barrie Treloar</name>
-      <email>baerrach@apache.org</email>
-      <roles>
-        <role>Committer</role>
-      </roles>
-      <timezone>Australia/Adelaide</timezone>
-    </developer>
-    <developer>
       <id>bdemers</id>
       <name>Brian Demers</name>
       <email>bdemers@apache.org</email>
@@ -381,6 +372,16 @@ under the License.
         <role>Committer</role>
       </roles>
       <timezone>+1</timezone>
+    </developer>
+    <developer>
+      <id>brett</id>
+      <name>Brett Porter</name>
+      <email>brett@apache.org</email>
+      <organization>ASF</organization>
+      <roles>
+        <role>Committer</role>
+      </roles>
+      <timezone>+10</timezone>
     </developer>
     <developer>
       <id>chrisgwarp</id>
@@ -409,16 +410,6 @@ under the License.
         <role>Committer</role>
       </roles>
       <timezone>-5</timezone>
-    </developer>
-    <developer>
-      <id>brett</id>
-      <name>Brett Porter</name>
-      <email>brett@apache.org</email>
-      <organization>ASF</organization>
-      <roles>
-        <role>Committer</role>
-      </roles>
-      <timezone>+10</timezone>
     </developer>
     <developer>
       <id>dfabulich</id>
@@ -661,6 +652,7 @@ under the License.
       <name>Andreas Gudian</name>
       <email>agudian@apache.org</email>
       <roles>
+        <!-- Andreas asked to go emeritus in June 2018 https://lists.apache.org/thread.html/qtjrnjdbmv7s63t4207z341nkmfsvrp5 (PMC-Only) -->
         <role>Emeritus</role>
       </roles>
       <timezone>Europe/Berlin</timezone>
@@ -669,13 +661,25 @@ under the License.
       <id>aramirez</id>
       <name>Allan Q. Ramirez</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
+    </developer>
+    <developer>
+      <id>baerrach</id>
+      <name>Barrie Treloar</name>
+      <email>baerrach@apache.org</email>
+      <roles>
+        <!-- Barrie asked to go emeritus in March 2017 https://lists.apache.org/thread.html/lfnf892hwl944p8ssdpvt32f5g52yyms -->
+        <role>Emeritus</role>
+      </roles>
+      <timezone>Australia/Adelaide</timezone>
     </developer>
     <developer>
       <id>bayard</id>
       <name>Henri Yandell</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -685,6 +689,7 @@ under the License.
       <email>carlos@apache.org</email>
       <organization>ASF</organization>
       <roles>
+        <!-- Carlos asked to go emeritus in October 2015 https://lists.apache.org/thread.html/03bf997r4ft4n5nhl96jfp3l1zv279bx (PMC only)-->
         <role>Emeritus</role>
       </roles>
       <timezone>+1</timezone>
@@ -693,6 +698,7 @@ under the License.
       <id>chrisjs</id>
       <name>Chris Stevenson</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -700,6 +706,7 @@ under the License.
       <id>dblevins</id>
       <name>David Blevins</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -707,6 +714,7 @@ under the License.
       <id>dlr</id>
       <name>Daniel Rall</name>
       <roles>
+        <!-- Got emeritus due community decision (2007) to make people without a commit in 12 months emeritus ( https://lists.apache.org/thread.html/qryww6l68bkwlfyd5lblnmql30klof7h ) -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -715,6 +723,7 @@ under the License.
       <name>Edwin Punzalan</name>
       <email>epunzalan@apache.org</email>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
       <timezone>-8</timezone>
@@ -723,6 +732,7 @@ under the License.
       <id>felipeal</id>
       <name>Felipe Leme</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -732,6 +742,7 @@ under the License.
       <email>igor@ifedorenko.com</email>
       <organization>Sonatype</organization>
       <roles>
+        <!-- No mail asking for emeritus found, but got removed from PMC group in 2025 https://lists.apache.org/thread.html/mf14qjgkrmvdhqst272ry05jr53hsm46 (PMC only) -->
         <role>Emeritus</role>
       </roles>
       <timezone>-5</timezone>
@@ -742,6 +753,7 @@ under the License.
       <email>jdcasey@apache.org</email>
       <organization>ASF</organization>
       <roles>
+        <!-- Asked to go emeritus in May 2016 https://lists.apache.org/thread.html/2flc7thz0gjoy7cy4xtobolcdyfodbmo (PMC only) -->
         <role>Emeritus</role>
       </roles>
       <timezone>-6</timezone>
@@ -752,6 +764,7 @@ under the License.
       <email>jmcconnell@apache.org</email>
       <organization>ASF</organization>
       <roles>
+        <!-- No emeritus related mail found on dev-ML, PMC-ML, or in Git-History, last in 2017 -->
         <role>Emeritus</role>
       </roles>
       <timezone>-6</timezone>
@@ -762,6 +775,7 @@ under the License.
       <email>joakime@apache.org</email>
       <organization>ASF</organization>
       <roles>
+        <!-- No emeritus related mail found on dev-ML, PMC-ML, or in Git-History, last in 2008 -->
         <role>Emeritus</role>
       </roles>
       <timezone>-5</timezone>
@@ -771,6 +785,7 @@ under the License.
       <name>Johnny Ruiz III</name>
       <email>jruiz@apache.org</email>
       <roles>
+        <!-- Got emeritus due community decision (2007) to make people without a commit in 12 months emeritus ( https://lists.apache.org/thread.html/qryww6l68bkwlfyd5lblnmql30klof7h ) -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -778,6 +793,7 @@ under the License.
       <id>jstrachan</id>
       <name>James Strachan</name>
       <roles>
+        <!-- No emeritus related mail found on dev-ML, PMC-ML, or in Git-History, last in 2006 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -787,6 +803,7 @@ under the License.
       <email>jtolentino@apache.org</email>
       <organization>ASF</organization>
       <roles>
+        <!-- No emeritus related mail found on dev-ML, PMC-ML, or in Git-History, last in 2006 -->
         <role>Emeritus</role>
       </roles>
       <timezone>+8</timezone>
@@ -797,6 +814,7 @@ under the License.
       <email>kenney@apache.org</email>
       <organization>Neonics</organization>
       <roles>
+        <!-- Got emeritus in 2013 after years of inactivity https://lists.apache.org/thread.html/vbncdzwk8wjhd29xnqf2pk683l5w28v2 (PMC only) -->
         <role>Emeritus</role>
       </roles>
       <timezone>+1</timezone>
@@ -806,6 +824,7 @@ under the License.
       <name>Kristian Rosenvold</name>
       <email>krosenvold@apache.org</email>
       <roles>
+        <!-- Kristian asked to go emeritus in April 2020 https://lists.apache.org/thread.html/l0lp3w7d89o4glrl36p0o9b43ps9l325 (PMC-only) -->
         <role>Emeritus</role>
       </roles>
       <timezone>+1</timezone>
@@ -816,6 +835,7 @@ under the License.
       <email>mperham@gmail.com</email>
       <organization>IBM</organization>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2009 https://svn.apache.org/viewvc/?view=revision&revision=834332 -->
         <role>Emeritus</role>
       </roles>
       <timezone>-6</timezone>
@@ -824,6 +844,7 @@ under the License.
       <id>ogusakov</id>
       <name>Oleg Gusakov</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -832,6 +853,7 @@ under the License.
       <name>Patrick Schneider</name>
       <email>pschneider@gmail.com</email>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
       <timezone>-6</timezone>
@@ -840,6 +862,7 @@ under the License.
       <id>rinku</id>
       <name>Rahul Thakur</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -847,6 +870,7 @@ under the License.
       <id>shinobu</id>
       <name>Shinobu Kuwai</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -854,6 +878,7 @@ under the License.
       <id>smorgrav</id>
       <name>Torbjorn Eikli Smorgrav</name>
       <roles>
+        <!-- Moved to emeritus by Brian Fox in 2010 due inactivity https://svn.apache.org/viewvc/?view=revision&revision=978942 -->
         <role>Emeritus</role>
       </roles>
     </developer>
@@ -863,6 +888,7 @@ under the License.
       <email>trygvis@apache.org</email>
       <organization>ASF</organization>
       <roles>
+        <!-- Confirmed going emeritus in July 2010 https://lists.apache.org/thread.html/vcnqy4xoh58n12yghk4dn04w41zmn82s (PMC-only) -->
         <role>Emeritus</role>
       </roles>
       <timezone>+1</timezone>
@@ -872,6 +898,7 @@ under the License.
       <name>Wendy Smoak</name>
       <email>wsmoak@apache.org</email>
       <roles>
+        <!-- Asked to go emeritus in July 2011 https://lists.apache.org/thread.html/l658mhc59p924x56n10890xwsm2zlxp8 (PMC-only) -->
         <role>Emeritus</role>
       </roles>
       <timezone>-7</timezone>
